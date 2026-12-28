@@ -12,7 +12,7 @@ body:
     attributes:
       label: Where did it happen?
       options:
-        - Application (laraplate)
+        - Development host (laraplate)
         - Core
         - CMS
         - AI
@@ -22,8 +22,6 @@ body:
         - Shop
         - CRM
         - Edge agent
-        - whisper-api
-        - sentence-transformers-api
         - Other
     validations:
       required: true
