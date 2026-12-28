@@ -5,8 +5,8 @@ Laraplate ecosystem:
 
 | Repository | What it is | License |
 |---|---|---|
-| [laraplate](https://github.com/getlaraplate/laraplate) | Laravel backend and Filament admin | AGPL-3.0 |
-| laracore, laracms, laraai, laraerp, larames, larasao, larashop, laracrm | Backend modules (`Modules/*` of `laraplate`) | AGPL-3.0 |
+| laracore, laracms, laraai, laraerp, larames, larasao, larashop, laracrm | Laraplate modules, each a Composer package; laracore is the base every installation has | AGPL-3.0 |
+| [laraplate](https://github.com/getlaraplate/laraplate) | Development host: holds the modules as `Modules/*` submodules and runs their tests | AGPL-3.0 |
 | [laraedge](https://github.com/getlaraplate/laraedge) | Go edge agent for machine data | AGPL-3.0 |
 | [whisper-api](https://github.com/getlaraplate/whisper-api), [sentence-transformers-api](https://github.com/getlaraplate/sentence-transformers-api) | Python inference services | Apache-2.0 |
 
@@ -104,7 +104,7 @@ Code, comments, PHPDoc, commit messages and documentation are written in English
 
 ### Laravel backend and modules (`laraplate`, `laraplate-*` modules)
 
-- PHP 8.5, Laravel 12, Filament 5, Livewire 4. Read the module `README.md` before working in a
+- PHP 8.5, Laravel 13, Filament 5, Livewire 4. Read the module `README.md` before working in a
   module.
 - Every PHP file declares `declare(strict_types=1);`, with explicit parameter and return types.
 - Follow the existing structure and the style of sibling files. Do not add new dependencies
